@@ -1,0 +1,7 @@
+{
+ "n": 16,
+ "max_abs_dlog_abs": 7.105427357601002e-15,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}

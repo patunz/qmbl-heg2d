@@ -1,0 +1,48 @@
+{
+ "instance_id": "HEG2D/square_26_P_13_13_1",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.196164235999592,
+   "sigma_per_site": 8.834720813141729e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 72.89034355082549,
+   "state_hash": "f06ce08f30c6e5ec"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.19603981094327708,
+   "sigma_per_site": 8.712649818413782e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 74.50750445108861,
+   "state_hash": "f06ce08f30c6e5ec"
+  }
+ ],
+ "agreement_sigmas": 1.0027675832799479,
+ "energy_per_site": -0.19610115793119545,
+ "sigma_per_site": 6.203482036146888e-05,
+ "energy_total": -5.098630106211082,
+ "sigma_total": 0.001612905329398191,
+ "target": {
+  "energy_per_site": -0.185,
+  "sigma_per_site": 0.0005,
+  "method": "VMC",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "gap": -0.060006259087543,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.1961,
+   "bound_type": "projected",
+   "method": "fixed-node DMC with backflow nodal structure optimized by the Linear Method"
+  }
+ ],
+ "problems": [],
+ "verified": true
+}

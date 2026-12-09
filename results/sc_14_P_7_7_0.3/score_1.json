@@ -1,0 +1,138 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_0.3",
+ "state": "/workspace/batch/HEG3D_sc_14_P_7_7_0.3/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": 149.79120861303926,
+ "sigma_total": 0.016879722710168497,
+ "energy_per_site": 10.699372043788518,
+ "sigma_per_site": 0.0012056944792977497,
+ "variance_total": 15.248412225004154,
+ "v_score": null,
+ "einf": null,
+ "dof": 14,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0033"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 62523, tail 64018, IAT 1.04"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.96, halves z +0.42, MSER cut 7.8% (z -1.37)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.36 (sqrt-n 3.36, 0.1% 3.49)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0003318837794994,
+  "e_rhat_bulk": 1.0002109690577372,
+  "e_rhat_folded": 1.0003318837794994,
+  "logabs_rhat": 1.0032581653044081,
+  "logabs_rhat_bulk": 1.0032581653044081,
+  "logabs_rhat_folded": 1.0008301246743199,
+  "ess_bulk": 62523.28721016619,
+  "ess_tail": 64017.52627296795,
+  "ess_raw": 62771.37234224275,
+  "iat": 1.044042810513747,
+  "tau_netket": 0.02202140525687346,
+  "sigma": 0.016879722710168497,
+  "sigma_iat": 0.015585886177892434,
+  "sigma_blocking": 0.01556690394710296,
+  "sigma_chain_means": 0.016879722710168497,
+  "sigma_ratio_max_min": 1.084333966954929,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.9572167400660981,
+  "halves_z": 0.42119223504443803,
+  "mser_cut_fraction": 0.0784313725490196,
+  "mser_cut_steps": 40,
+  "mser_cut_z": -1.3738223903712088,
+  "alpha": 3.3558688662489415,
+  "alpha_sqrt_n": 3.3558688662489415,
+  "alpha_0p1pct": 3.488211654820677,
+  "trim_1e-4_shift_iid_sigma": 0.13027946654704775,
+  "acceptance_mean": 0.9999237060546875,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 0.9998779296875,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.33169804971654493
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 26.419126773020253,
+ "device": "cuda:0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "4bccb5c4adc9",
+ "seed": 1,
+ "n_burn": 2000,
+ "qmbl_record": {
+  "energy_per_site": 10.695420861214286,
+  "bound_type": "extrapolated",
+  "method": "CCD"
+ },
+ "state_hash": "dcf6bdce284be45b",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -2.43432225334599 (kappa 3.43189) vs hf.mjs formula -2.43432225334599"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 8.881784197001252e-16,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi"
+  },
+  {
+   "name": "twist",
+   "value": 1.7763568394002505e-15,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.042871939556327475,
+ "local_energy": "verifier Ewald (kappa 3.43189) + kinetic by fwdlap",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": 10.699372043788518,
+ "scorer": "qrec_verify.continuum v1.8",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "jax:/workspace/batch/HEG3D_sc_14_P_7_7_0.3/state3d.py:build"
+}

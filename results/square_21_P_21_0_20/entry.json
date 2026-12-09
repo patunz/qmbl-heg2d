@@ -1,0 +1,42 @@
+{
+ "instance_id": "HEG2D/square_21_P_21_0_20",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.046453679561035376,
+   "sigma_per_site": 1.8773967400672098e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 25.190046582138166,
+   "state_hash": "e64d9c9ab4fb2728"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.04645571266608446,
+   "sigma_per_site": 1.7414319763763589e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 25.109503339976072,
+   "state_hash": "e64d9c9ab4fb2728"
+  }
+ ],
+ "agreement_sigmas": 0.7939633881559428,
+ "energy_per_site": -0.04645477239265606,
+ "sigma_per_site": 1.2767422539335714e-06,
+ "energy_total": -0.9755502202457772,
+ "sigma_total": 2.6811587332605e-05,
+ "target": {
+  "energy_per_site": -0.046335,
+  "sigma_per_site": 1.5e-05,
+  "method": "VMC",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "gap": -0.0025849226860053436,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true
+}

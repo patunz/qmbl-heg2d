@@ -1,0 +1,145 @@
+{
+ "instance_id": "HEG2D/square_37_P_37_0_20",
+ "state": "/workspace/batch/HEG2D_square_37_P_37_0_20/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -1.712392400419303,
+ "sigma_total": 5.696765172704711e-05,
+ "energy_per_site": -0.046280875687008186,
+ "sigma_per_site": 1.5396662628931652e-06,
+ "variance_total": 6.286764587559773e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 37,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0092"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 20533, tail 32818, IAT 3.18"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.07"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.32, halves z -0.51, MSER cut 2.0% (z +1.24)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 6.37 (sqrt-n 7.63, 0.1% 6.37)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0049444054674521,
+  "e_rhat_bulk": 1.0049444054674521,
+  "e_rhat_folded": 1.0014051865480702,
+  "logabs_rhat": 1.0091980745023283,
+  "logabs_rhat_bulk": 1.0091980745023283,
+  "logabs_rhat_folded": 1.0029100977337155,
+  "ess_bulk": 20532.519640919105,
+  "ess_tail": 32818.148714986404,
+  "ess_raw": 20624.539934952398,
+  "iat": 3.1775739098517377,
+  "tau_netket": 1.0887869549258689,
+  "sigma": 5.696765172704711e-05,
+  "sigma_iat": 5.521047254375665e-05,
+  "sigma_blocking": 5.3141717292886964e-05,
+  "sigma_chain_means": 5.696765172704711e-05,
+  "sigma_ratio_max_min": 1.0719949340943156,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.3238696757531912,
+  "halves_z": -0.5127673867746925,
+  "mser_cut_fraction": 0.0196078431372549,
+  "mser_cut_steps": 10,
+  "mser_cut_z": 1.2389055544282974,
+  "alpha": 6.373933632058826,
+  "alpha_sqrt_n": 7.628640324109682,
+  "alpha_0p1pct": 6.373933632058826,
+  "trim_1e-4_shift_iid_sigma": -0.14046747864955877,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.1896181855993575
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 94.41107502789237,
+ "device": "cuda:0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "6c849a0f2820",
+ "seed": 1,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -1.707365,
+  "sigma_total": 0.00037,
+  "energy_per_site": -0.046145,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 0.0001358756870081876,
+ "z_vs_record": 13.42932510364334,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "330da05abad08cef",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0180879068513788 (kappa 0.0185504) vs hf.mjs formula -0.0180879068513788"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.842170943040401e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi"
+  },
+  {
+   "name": "twist",
+   "value": 2.842170943040401e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 1.1948620140444437,
+ "local_energy": "verifier Ewald (kappa 0.0185504) + kinetic by fwdlap",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.046280875687008186,
+ "scorer": "qrec_verify.continuum v1.8",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "jax:/workspace/batch/HEG2D_square_37_P_37_0_20/state.py:build"
+}

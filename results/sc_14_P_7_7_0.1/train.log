@@ -1,0 +1,93 @@
+N=14 L=0.3885 params=36
+burn-in done, step 0.0146
+E1204 21:14:16.929661    7329 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module input_reduce_fusion.13 for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1204 21:14:19.173869    7214 slow_operation_alarm.cc:140] The operation took 2m2.244292895s
+
+********************************
+[Compiling module input_reduce_fusion.13 for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+it     0  E/N 106.932174  var/N 18.34870  acc 0.50  |dp|_S 25.4  163s
+it    25  E/N 106.876222  var/N 72.06014  acc 0.50  |dp|_S 51.6  164s
+it    50  E/N 106.852237  var/N 176.04572  acc 0.50  |dp|_S 83  165s
+it    75  E/N 106.906252  var/N 54.81378  acc 0.50  |dp|_S 42.5  166s
+it   100  E/N 107.000171  var/N 64.44222  acc 0.50  |dp|_S 49.2  167s
+it   125  E/N 106.891644  var/N 142.51850  acc 0.50  |dp|_S 72.8  168s
+it   150  E/N 106.879219  var/N 42.41068  acc 0.50  |dp|_S 35.8  169s
+it   175  E/N 106.966365  var/N 37.73379  acc 0.50  |dp|_S 34.5  170s
+it   200  E/N 106.898682  var/N 11.46423  acc 0.50  |dp|_S 8.18  171s
+it   225  E/N 106.911956  var/N 172.14730  acc 0.50  |dp|_S 82.9  173s
+it   250  E/N 106.919663  var/N 14.46059  acc 0.50  |dp|_S 15.2  174s
+it   275  E/N 107.010843  var/N 162.46560  acc 0.50  |dp|_S 78.8  175s
+it   300  E/N 106.883170  var/N 56.36814  acc 0.50  |dp|_S 41.9  176s
+it   325  E/N 106.894843  var/N 12.07663  acc 0.50  |dp|_S 9.1  177s
+it   350  E/N 106.926719  var/N 202.23423  acc 0.50  |dp|_S 84.7  178s
+it   375  E/N 106.892014  var/N 9.02265  acc 0.50  |dp|_S 3.65  179s
+it   400  E/N 106.964722  var/N 72.21380  acc 0.50  |dp|_S 45.7  180s
+it   425  E/N 106.914773  var/N 206.61432  acc 0.50  |dp|_S 83.1  181s
+it   450  E/N 106.953618  var/N 113.16518  acc 0.50  |dp|_S 65.6  182s
+it   475  E/N 107.057576  var/N 131.28044  acc 0.50  |dp|_S 67.6  183s
+it   500  E/N 106.948087  var/N 119.78748  acc 0.50  |dp|_S 67.2  184s
+it   525  E/N 106.902826  var/N 14.98011  acc 0.50  |dp|_S 14.4  185s
+it   550  E/N 106.939255  var/N 149.48674  acc 0.50  |dp|_S 68.7  187s
+it   575  E/N 107.073343  var/N 139.27237  acc 0.50  |dp|_S 71.3  188s
+it   600  E/N 106.907097  var/N 10.61352  acc 0.50  |dp|_S 9.04  189s
+it   625  E/N 106.897964  var/N 33.02365  acc 0.50  |dp|_S 33.7  190s
+it   650  E/N 106.969094  var/N 135.26367  acc 0.50  |dp|_S 72.6  191s
+it   675  E/N 106.875336  var/N 16.43889  acc 0.50  |dp|_S 16.4  192s
+it   700  E/N 106.922777  var/N 50.73006  acc 0.51  |dp|_S 39  193s
+it   725  E/N 106.911102  var/N 33.67093  acc 0.50  |dp|_S 32.3  194s
+it   750  E/N 106.971288  var/N 156.30602  acc 0.50  |dp|_S 74  195s
+it   775  E/N 106.900919  var/N 10.96430  acc 0.50  |dp|_S 7.66  196s
+it   800  E/N 106.933769  var/N 11.60960  acc 0.50  |dp|_S 7.57  197s
+it   825  E/N 107.010460  var/N 151.62834  acc 0.50  |dp|_S 76.2  198s
+it   850  E/N 106.897849  var/N 26.97734  acc 0.50  |dp|_S 19.9  199s
+it   875  E/N 106.905870  var/N 114.14566  acc 0.50  |dp|_S 65.8  201s
+it   900  E/N 106.917649  var/N 76.27803  acc 0.50  |dp|_S 52.8  202s
+it   925  E/N 106.894172  var/N 12.33288  acc 0.50  |dp|_S 10.3  203s
+it   950  E/N 107.002937  var/N 126.19750  acc 0.50  |dp|_S 68.7  204s
+it   975  E/N 106.905257  var/N 17.44286  acc 0.50  |dp|_S 16.8  205s
+it  1000  E/N 106.882911  var/N 250.27819  acc 0.50  |dp|_S 86.8  206s
+it  1025  E/N 106.878543  var/N 16.69800  acc 0.50  |dp|_S 17.4  207s
+it  1050  E/N 106.946278  var/N 81.21111  acc 0.51  |dp|_S 51.5  208s
+it  1075  E/N 106.918893  var/N 21.84495  acc 0.50  |dp|_S 21.5  209s
+it  1100  E/N 106.950790  var/N 98.37374  acc 0.50  |dp|_S 57.1  210s
+it  1125  E/N 106.891555  var/N 136.43067  acc 0.50  |dp|_S 73.4  211s
+it  1150  E/N 106.901318  var/N 78.14591  acc 0.50  |dp|_S 52.6  212s
+it  1175  E/N 106.922743  var/N 80.46340  acc 0.50  |dp|_S 56  213s
+it  1200  E/N 106.924790  var/N 28.34350  acc 0.50  |dp|_S 25.2  215s
+it  1225  E/N 106.922269  var/N 29.93741  acc 0.50  |dp|_S 28  216s
+it  1250  E/N 106.924075  var/N 166.56591  acc 0.50  |dp|_S 76  217s
+it  1275  E/N 106.909559  var/N 8.92889  acc 0.50  |dp|_S 2.03  218s
+it  1300  E/N 106.937394  var/N 28.20305  acc 0.50  |dp|_S 29.6  219s
+it  1325  E/N 106.949501  var/N 121.66482  acc 0.50  |dp|_S 65.6  220s
+it  1350  E/N 106.901276  var/N 29.92379  acc 0.50  |dp|_S 28.3  221s
+it  1375  E/N 106.902713  var/N 186.54615  acc 0.50  |dp|_S 85.3  222s
+it  1400  E/N 106.907416  var/N 13.11294  acc 0.50  |dp|_S 12.5  223s
+it  1425  E/N 106.908215  var/N 10.33728  acc 0.50  |dp|_S 7.88  224s
+it  1450  E/N 106.896361  var/N 12.77003  acc 0.50  |dp|_S 11.4  225s
+it  1475  E/N 106.943024  var/N 50.63184  acc 0.50  |dp|_S 40.3  226s
+it  1500  E/N 106.888483  var/N 18.62509  acc 0.50  |dp|_S 17.9  227s
+it  1525  E/N 106.962309  var/N 119.17987  acc 0.50  |dp|_S 67.5  228s
+it  1550  E/N 106.883439  var/N 11.35567  acc 0.50  |dp|_S 8.82  230s
+it  1575  E/N 106.955856  var/N 221.74434  acc 0.50  |dp|_S 89.5  231s
+it  1600  E/N 106.928404  var/N 140.36982  acc 0.50  |dp|_S 67.7  232s
+it  1625  E/N 106.898352  var/N 10.94324  acc 0.50  |dp|_S 9.05  233s
+it  1650  E/N 106.906178  var/N 14.03240  acc 0.50  |dp|_S 13.3  234s
+it  1675  E/N 107.001057  var/N 119.90148  acc 0.50  |dp|_S 67.8  235s
+it  1700  E/N 106.917150  var/N 38.72426  acc 0.50  |dp|_S 30.3  236s
+it  1725  E/N 106.931933  var/N 50.93960  acc 0.50  |dp|_S 46.1  237s
+it  1750  E/N 106.910320  var/N 11.41787  acc 0.50  |dp|_S 8.94  238s
+it  1775  E/N 107.023646  var/N 156.70646  acc 0.50  |dp|_S 78.6  239s
+it  1800  E/N 106.878899  var/N 124.84186  acc 0.50  |dp|_S 71.7  240s
+it  1825  E/N 106.886434  var/N 17.07837  acc 0.50  |dp|_S 15.4  241s
+it  1850  E/N 106.953512  var/N 43.45994  acc 0.50  |dp|_S 37.5  242s
+it  1875  E/N 106.888887  var/N 14.98442  acc 0.50  |dp|_S 18.7  243s
+it  1900  E/N 106.911375  var/N 12.63897  acc 0.50  |dp|_S 11.5  244s
+it  1925  E/N 106.929411  var/N 25.52409  acc 0.50  |dp|_S 24.7  245s
+it  1950  E/N 106.858857  var/N 10.38485  acc 0.50  |dp|_S 6.9  247s
+it  1975  E/N 106.898341  var/N 68.20950  acc 0.50  |dp|_S 47.4  248s
+it  1999  E/N 106.944207  var/N 20.79493  acc 0.50  |dp|_S 23.8  249s
+{"instance": "HEG3D/sc_14_P_7_7_0.1", "energy_per_site": 106.92948866155893, "sigma_per_site": 0.0026095729941265134, "blocks": 200, "chains": 4096, "moves_per_block": 20, "step": 0.014397109894032112}

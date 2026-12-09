@@ -1,0 +1,146 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_60",
+ "state": "/workspace/batch/HEG3D_sc_14_P_7_7_60/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.17095516952308093,
+ "sigma_total": 3.0617559198287104e-05,
+ "energy_per_site": -0.012211083537362924,
+ "sigma_per_site": 2.1869685141633646e-06,
+ "variance_total": 1.176926239644784e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 14,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0124"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 12645, tail 24675, IAT 5.22"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.65, halves z +0.96, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 7.93 (sqrt-n 7.93, 0.1% 10.42)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.007477798458891,
+  "e_rhat_bulk": 1.007477798458891,
+  "e_rhat_folded": 1.0022263392630308,
+  "logabs_rhat": 1.0124262339897168,
+  "logabs_rhat_bulk": 1.0124262339897168,
+  "logabs_rhat_folded": 1.002817496112369,
+  "ess_bulk": 12644.609363881726,
+  "ess_tail": 24675.243163572868,
+  "ess_raw": 12554.751272838883,
+  "iat": 5.220015799260114,
+  "tau_netket": 2.110007899630057,
+  "sigma": 3.0617559198287104e-05,
+  "sigma_iat": 3.0617559198287104e-05,
+  "sigma_blocking": 2.9607715033618598e-05,
+  "sigma_chain_means": 2.9258727498656697e-05,
+  "sigma_ratio_max_min": 1.0464419274451628,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.6533353750528195,
+  "halves_z": 0.9628441945337554,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 7.929019237639158,
+  "alpha_sqrt_n": 7.929019237639158,
+  "alpha_0p1pct": 10.424347667671006,
+  "trim_1e-4_shift_iid_sigma": 0.13881292393598646,
+  "acceptance_mean": 0.9999237060546875,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 1.0000610388817677,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.0179526338390783
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 23.693740783026442,
+ "device": "cuda:0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "6c849a0f2820",
+ "seed": 1,
+ "n_burn": 2000,
+ "qmbl_record": {
+  "energy_per_site": -0.0106187538205,
+  "bound_type": "extrapolated",
+  "method": "CCD"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.0106187538205,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "5aef7649759af545",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -0.0121716112667299 (kappa 0.0171594) vs hf.mjs formula -0.0121716112667299"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 3.552713678800501e-15,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi"
+  },
+  {
+   "name": "twist",
+   "value": 1.4210854715202004e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 4.647994553022602,
+ "local_energy": "verifier Ewald (kappa 0.0171594) + kinetic by fwdlap",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.012211083537362924,
+ "scorer": "qrec_verify.continuum v1.8",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "jax:/workspace/batch/HEG3D_sc_14_P_7_7_60/state3d.py:build"
+}

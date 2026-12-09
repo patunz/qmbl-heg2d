@@ -1,0 +1,9 @@
+{
+ "instance": "HEG3D/sc_38_P_19_19_2",
+ "energy_per_site": -0.015375075340999148,
+ "sigma_per_site": 1.9365835045612524e-05,
+ "blocks": 200,
+ "chains": 2048,
+ "moves_per_block": 20,
+ "step": 0.15677343139912958
+}

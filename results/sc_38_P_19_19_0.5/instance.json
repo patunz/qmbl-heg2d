@@ -1,0 +1,127 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 38,
+  "boundary": "P",
+  "params": {
+    "N_up": 19,
+    "N_dn": 19,
+    "rs": 0.5,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_38_P_19_19_0.5",
+  "rows": [
+    {
+      "energy": 121.862739634,
+      "sigma": 0.001,
+      "energy_variance": null,
+      "dof": 38,
+      "einf": null,
+      "v_score": null,
+      "method": "FCIQMC",
+      "ansatz": null,
+      "method_detail": "initiator (n_add = 3), run at 922 spin orbitals; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "i-FCIQMC, single-point basis-limit estimate (run at M = 922)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "J. J. Shepherd, G. H. Booth & A. Alavi, Investigation of the full configuration interaction quantum Monte Carlo method using homogeneous electron gas models, J. Chem. Phys. 136, 244101 (2012), arXiv:1201.4691, doi:10.1063/1.4720076",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1201.4691 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -1.849(1) (total, Ha)",
+        "note": "Table II, rs=0.5, N=38, column Ecorr (a.u.); sources/1201.4691.txt line 20999; printed correlation energy -1.849(1) Ha for 38 electrons; E = E_HF + E_c with E_HF = 3.25557209564 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text, Tables I and II; AIP copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#127: sigma 0.000988 -> 0.001 (The printed error bar is 0.001 (total). The loader stored sigma_per_site rounded to two significant digits (\"sigma_per_site\": 0.000026,), so sigma = round(0.001/38, 2 s.f.) x 38 = 0.000988. One loader) | Correlation energy E_c = E - E_HF, total for the cell, Hartree; 14, 38 or 54 electrons in a simple cubic cell at the Gamma point, a closed shell, so E_HF is the unique plane-wave determinant's. Stored E = E_HF + E_c with E_HF from QMBL (checks/heg-hf/hf.mjs; RULES.md 12.3, 2026-10-19).",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": 121.906829933,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 38,
+      "einf": null,
+      "v_score": null,
+      "method": "CCD",
+      "ansatz": null,
+      "method_detail": "3071 plane waves (6142 spin orbitals)",
+      "method_as_published": "CCD (3071 plane waves, data release of arXiv:2403.04645)",
+      "family": "FCIQMC / CC",
+      "bound_type": "projected",
+      "bound_type_reason": "coupled cluster in a finite basis: not variational, projected (RULES.md 12.4; assigned during source reading)",
+      "reference": "J. Butler, M. Hjorth-Jensen & J. G. Lietz, Accelerating the Convergence of Coupled Cluster Calculations of the Homogeneous Electron Gas Using Bayesian Ridge Regression, J. Chem. Phys. 161, 134108 (2024), arXiv:2403.04645, doi:10.1063/5.0222773 (data: github.com/butler-julie/HEG-SRE)",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-20",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-20",
+        "method": "source text of arXiv:2403.04645 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -1.8049097010386239",
+        "note": "sources/2403.04645-repo-raw_data-rs_0_5-N_38.csv line 32: largest basis of the file, 70 shells = 3071 plane waves (6142 spin orbitals), 3 occupied shells = 19 electrons per spin; CCD correlation energy -1.8049097010386239 Ha (total); E = E_HF + E_c with E_HF = 3.25557209564 Ha per electron (QMBL, checks/heg-hf/hf.mjs) | Simple cubic cell, plane waves k = 2 pi n / L at Gamma, closed shells; the CCD values agree with arXiv:1310.6806's full CCD to 0.2 mHa at N = 14 (rs = 0.1 and 0.5).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-10",
+          "scope": "value",
+          "method": "github.com/butler-julie/HEG-SRE raw_data/<rs>/<N>.csv fetched 2026-11-10 (sources/rp2-dl/butler-*.csv), byte-identical to qmbl sources/2403.04645-repo-raw_data-*.csv; arXiv:2403.04645v3 text (sources/2403.04645.txt) for the Hamiltonian; J. Chem. Phys. 161, 134108 not reachable (pubs.aip.org HTTP 403, Cloudflare); E_HF recomputed independently (own Python plane-wave HF + Ewald Madelung, sc cell, Gamma; Madelung constant -2.8372974795/L)",
+          "location": "raw_data/rs_0_5/N_38.csv, last line (num states = 3 70), column cc",
+          "reported_as": "E_c = -1.8049097010386239 (Hartree, total)",
+          "conversion": "38 x 3.2555720956436 + (-1.8049097010386239) = 121.906829933; stored 121.906829933 (diff 4.2e-10)",
+          "note": "Eq. (5) of the paper: H = -1/2 sum nabla^2 + 1/2 sum v_ab + 1/2 N v_M (Madelung included), plane waves, periodic, closed shells (magic numbers); CSV columns 'num states cc mbpt': num = occupied shells per spin, states = shells in the basis, cc = Delta E_CCD total (paper Fig. 2 plots Delta E_CCD,6142/N). 70 shells = 3071 plane waves = 6142 spin orbitals (own enumeration of |n|^2 <= 81), the largest basis in every file and the paper's M = 6,142. bound_type projected (finite-basis CC, RULES 12.4) and largest basis per method (RULES 12.3) hold. No other row on the instance repeats this number.",
+          "source_entry": "RP2-heg3d-hubbard-tv-heisenberg#3 (qmbl-verify 2026-11-10b)"
+        }
+      },
+      "artifacts": {
+        "code": "https://github.com/butler-julie/HEG-SRE",
+        "read_from": {
+          "quote": "All code and data needed to recreate the plots and calculations in this paper are available at www.github.com/butler-julie/HEG-SRE.",
+          "location": "arXiv:2403.04645 (sources/2403.04645.txt), end of Conclusion (before Acknowledgements)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    }
+  ],
+  "url": "https://qmbl.org/i/HEG3D/sc_38_P_19_19_0.5/",
+  "per_site_divisor": 38,
+  "per_site_label": "E/N (Ha)",
+  "best": {
+    "exact": null,
+    "variational": null,
+    "projected": {
+      "energy": 121.906829933,
+      "sigma": null,
+      "method": "CCD",
+      "ansatz": null,
+      "method_detail": "3071 plane waves (6142 spin orbitals)",
+      "reference": "J. Butler, M. Hjorth-Jensen & J. G. Lietz, Accelerating the Convergence of Coupled Cluster Calculations of the Homogeneous Electron Gas Using Bayesian Ridge Regression, J. Chem. Phys. 161, 134108 (2024), arXiv:2403.04645, doi:10.1063/5.0222773 (data: github.com/butler-julie/HEG-SRE)",
+      "bound_type": "projected",
+      "energy_per_site": 3.2080744719210528
+    },
+    "extrapolated": {
+      "energy": 121.862739634,
+      "sigma": 0.001,
+      "method": "FCIQMC",
+      "ansatz": null,
+      "method_detail": "initiator (n_add = 3), run at 922 spin orbitals; extrapolated: 1/M → 0 (complete basis)",
+      "reference": "J. J. Shepherd, G. H. Booth & A. Alavi, Investigation of the full configuration interaction quantum Monte Carlo method using homogeneous electron gas models, J. Chem. Phys. 136, 244101 (2012), arXiv:1201.4691, doi:10.1063/1.4720076",
+      "bound_type": "extrapolated",
+      "energy_per_site": 3.2069142008947367
+    },
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": 121.862739634,
+    "sigma": 0.001,
+    "method": "FCIQMC",
+    "ansatz": null,
+    "method_detail": "initiator (n_add = 3), run at 922 spin orbitals; extrapolated: 1/M → 0 (complete basis)",
+    "reference": "J. J. Shepherd, G. H. Booth & A. Alavi, Investigation of the full configuration interaction quantum Monte Carlo method using homogeneous electron gas models, J. Chem. Phys. 136, 244101 (2012), arXiv:1201.4691, doi:10.1063/1.4720076",
+    "bound_type": "extrapolated",
+    "energy_per_site": 3.2069142008947367
+  },
+  "no_record_reason": null
+}

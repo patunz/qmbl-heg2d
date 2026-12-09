@@ -56,9 +56,31 @@ def _g_shells(L, n_shells):
     return G
 
 
-def init_params():
+# Range of the starting Jastrow, in units of sqrt(rs): read off the optimised u at rs = 5 and 10 (N = 26).
+F_ANTI, F_PAR = 1.5, 2.4
+
+
+def _u_start(gamma, F, Lc):
+    """Free coefficients of u closest (least squares, 2D measure) to -gamma F exp(-r / F).
+
+    With all coefficients zero the cusp term alone gives u = gamma r (1 - r / Lc)^3, which peaks at Lc / 4 with
+    height ~ 0.1 gamma Lc: an attraction on the scale of the cell that grows like rs sqrt(N) and makes the
+    electrons clump at low density. The target is repulsive and saturates on the scale of rs instead.
+    """
+    t = np.linspace(0.0, 1.0, 2001)
+    c3 = Lc ** 3 * (t - 1) ** 3
+    cols = [c3 * (1 + 3 * t)] + [c3 * t ** l for l in range(2, N_U + 1)]      # a_0, then b_l = a_l Lc^l
+    rhs = -gamma * F * np.exp(-t * Lc / F) + gamma * Lc * (t - 1) ** 3 * t
+    w = np.sqrt(t)
+    sol = np.linalg.lstsq(np.stack(cols, 1) * w[:, None], rhs * w, rcond=None)[0]
+    return np.concatenate([sol[:1], sol[1:] / Lc ** np.arange(2, N_U + 1)])
+
+
+def init_params(instance):
+    _, _, L = geometry(instance)
+    s = np.sqrt(float(instance["params"]["rs"]))
     return {
-        "u_par": np.zeros(N_U), "u_anti": np.zeros(N_U),          # alpha_0, alpha_2.. (alpha_1 from cusp)
+        "u_par": _u_start(1.0 / 3.0, F_PAR * s, L / 2), "u_anti": _u_start(1.0, F_ANTI * s, L / 2),
         "eta_par": np.zeros(N_ETA), "eta_anti": np.zeros(N_ETA),
         "p": np.zeros(N_P),
     }
@@ -111,9 +133,13 @@ def build(instance):
         eta = jnp.where(same, poly_cut(dist, params["eta_par"]), poly_cut(dist, params["eta_anti"]))
         eta = jnp.where(offdiag, eta, 0.0)
         y = r + jnp.sum(eta[..., None] * d, axis=1)
-        s1, l1 = jnp.linalg.slogdet(orbitals(y[:n_up], k_up))
-        s2, l2 = jnp.linalg.slogdet(orbitals(y[n_up:], k_dn))
-        return s1 * s2, l1 + l2 + J
+        sign, logabs = 1.0, J
+        for ys, ks in ((y[:n_up], k_up), (y[n_up:], k_dn)):
+            if ys.shape[0] == 0:                                    # a fully polarised gas has no down determinant
+                continue
+            s, l = jnp.linalg.slogdet(orbitals(ys, ks))
+            sign, logabs = sign * s, logabs + l
+        return sign, logabs
 
     def apply_fn(params, x):
         params = {k: jnp.asarray(v) for k, v in params.items()}

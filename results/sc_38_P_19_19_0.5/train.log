@@ -1,0 +1,20 @@
+N=38 L=2.7097 params=36
+burn-in done, step 0.0422
+it     0  E/N 3.226301  var/N 0.66012  acc 0.50  |dp|_S 7.43  33s
+it    25  E/N 3.209749  var/N 0.16734  acc 0.50  |dp|_S 2.54  40s
+it    50  E/N 3.207950  var/N 0.23205  acc 0.50  |dp|_S 3.39  47s
+it    75  E/N 3.207733  var/N 0.13155  acc 0.50  |dp|_S 2.25  54s
+it   100  E/N 3.207647  var/N 0.21790  acc 0.50  |dp|_S 3.22  61s
+it   125  E/N 3.210636  var/N 0.13887  acc 0.50  |dp|_S 2.3  69s
+it   150  E/N 3.209759  var/N 0.16380  acc 0.50  |dp|_S 2.49  76s
+it   175  E/N 3.208236  var/N 0.13378  acc 0.50  |dp|_S 2.35  83s
+it   200  E/N 3.208278  var/N 0.19350  acc 0.50  |dp|_S 3.4  90s
+it   225  E/N 3.209104  var/N 0.11286  acc 0.51  |dp|_S 2.09  97s
+it   250  E/N 3.208785  var/N 0.16870  acc 0.50  |dp|_S 2.7  104s
+it   275  E/N 3.209325  var/N 0.09354  acc 0.50  |dp|_S 1.96  111s
+it   300  E/N 3.208220  var/N 0.21298  acc 0.50  |dp|_S 3.73  118s
+it   325  E/N 3.209493  var/N 0.12214  acc 0.49  |dp|_S 2.62  125s
+it   350  E/N 3.208165  var/N 0.14490  acc 0.50  |dp|_S 2.65  132s
+it   375  E/N 3.208541  var/N 0.09201  acc 0.50  |dp|_S 1.77  139s
+it   399  E/N 3.208851  var/N 0.11673  acc 0.50  |dp|_S 2.43  146s
+{"instance": "HEG3D/sc_38_P_19_19_0.5", "energy_per_site": 3.2094258773649096, "sigma_per_site": 0.0001402940872015306, "blocks": 200, "chains": 2048, "moves_per_block": 20, "step": 0.04138693063578253}

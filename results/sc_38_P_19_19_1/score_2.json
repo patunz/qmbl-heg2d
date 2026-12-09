@@ -1,0 +1,138 @@
+{
+ "instance_id": "HEG3D/sc_38_P_19_19_1",
+ "state": "/workspace/batch/HEG3D_sc_38_P_19_19_1/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 38 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": 19.978883101228192,
+ "sigma_total": 0.003617502606387482,
+ "energy_per_site": 0.5257600816112682,
+ "sigma_per_site": 9.51974370101969e-05,
+ "variance_total": 0.7980508443998547,
+ "v_score": null,
+ "einf": null,
+ "dof": 38,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0052"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 62134, tail 63658, IAT 1.05"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.42, halves z -1.32, MSER cut 5.9% (z +0.65)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.81 (sqrt-n 3.49, 0.1% 2.81)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.00017954091656,
+  "e_rhat_bulk": 0.9999153369454525,
+  "e_rhat_folded": 1.00017954091656,
+  "logabs_rhat": 1.0051556368970151,
+  "logabs_rhat_bulk": 1.0051556368970151,
+  "logabs_rhat_folded": 1.0014819987395132,
+  "ess_bulk": 62134.21326929655,
+  "ess_tail": 63658.36432929928,
+  "ess_raw": 62346.64740978362,
+  "iat": 1.0511551578588314,
+  "tau_netket": 0.0255775789294157,
+  "sigma": 0.003617502606387482,
+  "sigma_iat": 0.0035777396023607077,
+  "sigma_blocking": 0.003617502606387482,
+  "sigma_chain_means": 0.003441904295236092,
+  "sigma_ratio_max_min": 1.0510177785577695,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.42092755986215175,
+  "halves_z": -1.3180836398420768,
+  "mser_cut_fraction": 0.058823529411764705,
+  "mser_cut_steps": 30,
+  "mser_cut_z": 0.6536391281945035,
+  "alpha": 2.808394982152988,
+  "alpha_sqrt_n": 3.4867773543386624,
+  "alpha_0p1pct": 2.808394982152988,
+  "trim_1e-4_shift_iid_sigma": 0.17654483884746394,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.8896362522470938
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 44.464098603930324,
+ "device": "cuda:0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "6c849a0f2820",
+ "seed": 2,
+ "n_burn": 2000,
+ "qmbl_record": {
+  "energy_per_site": 0.5247797403473684,
+  "bound_type": "extrapolated",
+  "method": "FCIQMC"
+ },
+ "state_hash": "f0ac1413b43f96a4",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 2.220446049250313e-16,
+   "pass": true,
+   "detail": "xi -0.523537108767638 (kappa 0.738079) vs hf.mjs formula -0.523537108767638"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 7.105427357601002e-15,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi"
+  },
+  {
+   "name": "twist",
+   "value": 1.0658141036401503e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.08266919519822861,
+ "local_energy": "verifier Ewald (kappa 0.738079) + kinetic by fwdlap",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": 0.5257600816112682,
+ "scorer": "qrec_verify.continuum v1.8",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "jax:/workspace/batch/HEG3D_sc_38_P_19_19_1/state3d.py:build"
+}

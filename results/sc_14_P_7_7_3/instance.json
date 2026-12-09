@@ -1,0 +1,558 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 14,
+  "boundary": "P",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 3,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_14_P_7_7_3",
+  "rows": [
+    {
+      "energy": -1.02929094294,
+      "sigma": 0.0005,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "ph-AFQMC",
+      "ansatz": "RHF",
+      "method_detail": "single-determinant RHF trial, basis M = 925 plane waves (1850 spin orbitals), time step 0.005 a.u., 2880 walkers; QMCPACK",
+      "method_as_published": "RHF+ph-AFQMC [single-determinant RHF trial, basis M = 925 plane waves (1850 spin orbitals), time step 0.005 a.u., 2880 walkers; QMCPACK] (arXiv:1905.04361)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Joonho Lee, Fionn D. Malone, Miguel A. Morales, An Auxiliary-Field Quantum Monte Carlo Perspective on the Ground State of the Dense Uniform Electron Gas: An Investigation with Hartree-Fock Trial Wavefunctions, J. Chem. Phys. 151, 064122, arXiv:1905.04361, doi:10.1063/1.5109572",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1905.04361 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.3725(5)",
+        "note": "Table III, rs=3.0, M=925, column ph-AFQMC; sources/1905.04361.txt line 502; printed in Ha, total; printed correlation energy -0.3725(5), E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#169: sigma 0.000504 -> 0.0005 (The printed error bar is 0.0005 (total). The loader stored sigma_per_site rounded to two significant digits (\"sigma_per_site\": 0.000036,), so sigma = round(0.0005/14, 2 s.f.) x 14 = 0.000504. One load); qmbl-verify 2026-10-19 SP7-heg3d-tfising#170: method \"RHF+ph-AFQMC [phaseless AFQMC with a single-determinant RHF trial, time step 0.005 a.u., 2880 walkers (txt line 325-327)] (arXiv:1905.04361)\" -> \"RHF+ph-AFQMC [single-determinant RHF trial, basis M = 925 plane waves (1850 spin orbitals), time step 0.005 a.u., 2880 walkers; QMCPACK] (arXiv:1905.04361)\" (The method string omits the basis size M although the energy is a finite-basis value and the instance carries several rows of this paper that differ only in M (they are indistinguishable by method). I) | Eq. (19) (txt line 210): H = T + Vee + E_M; txt lines 232-237: 'the Madelung energy E_M is included to account for the self-interaction of the Ewald sum under periodic boundary conditions. For simplicity we use the formula proposed by Schoof and co-workers' E_M ~ -2.837297 (3/4pi)^(1/3) N^(2/3)/rs (Eq. 22, txt line 238-239). So the Madelung term is included, but through the approximate closed form (Ref 76: T. Schoof, S. Groth, J. Vorberger, M. Bonitz, PRL 115, 130402 (2015)), not through a stated Ewald sum. No Hartree-Fock energy is printed. Reader's own check (python, scratch-R8/hf.py, NOT QM",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "QMCPACK",
+            "version": null,
+            "url": "https://qmcpack.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "Unless otherwise noted, the AFQMC calculations in this work were performed by a development version of QMCPACK87. PAUXY88 was also used in the initial testing stages. Unless noted otherwise, AFQMC results below are obtained using QMCPACK. ... ph-AFQMC calculations were performed using the development version of QMCPACK.",
+          "location": "arXiv:1905.04361 (sources/1905.04361.txt), Sec. III Computational Details ... caption of Table IV",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.996290942945,
+      "sigma": 0.0000994,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSD",
+      "ansatz": null,
+      "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSD; CBS fit: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by fit level differences; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCSD [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSD; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1706.09923 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.3395(1)",
+        "note": "Table I, row CCSD, rs=3.0 a0 (own value); sources/1706.09923.txt line 306; printed in Ha, total; printed correlation energy -0.3395(1), E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#15: method_as_published \"CCSD [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSD; ion: CCSD fitted in 1/M with chosen polynomial order, higher levels by ing l; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" -> \"CCSD [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSD; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" (The value is correct (E_c = -0.3395(1) at Table I (txt lines 303-311), row CCSD, column rs = 3 a0 (14-electron UEG, CBS-extrapolated correlation energies in hartrees, total); E = N E_HF + E_c = 14 x -) | Eq. (7) (txt line 154-159): 'H = sum_k 1/2 (k^2 + V_M) c+c + ...', with 'V_M the Madelung constant that does not affect the correlation energy'; cubic box of length L; no Ewald-sum statement; no Hartree-Fock energy printed. Only correlation energies are printed, so the convention cannot be checked against a printed HF value.",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "HANDE-QMC",
+            "version": null,
+            "url": "https://github.com/hande-qmc/hande"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "we calculate ground state correlation energies with stochastic coupled cluster ranging from coupled cluster singles and doubles (CCSD) to coupled cluster including all excitations up to quintuples (CCSDTQ5). ... For our stochastic calculations, we have made use of development versions of the HANDE code56. ... We have also run some FCIQMC calculations to compare our CCMC results to and we used the conventional and initiator versions for FCIQMC",
+          "location": "arXiv:1706.09923 (sources/1706.09923.txt), abstract; Sec. II (Coupled Cluster Monte Carlo); footnote 56 (\"See Ref. 69 and http://www.hande.org.uk/ for information and code.\")",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -1.03479094295,
+      "sigma": 0.000294,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSDT",
+      "ansatz": null,
+      "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDT; CBS fit: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by fit level differences; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCSDT [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDT; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1706.09923 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.3780(3)",
+        "note": "Table I, row CCSDT, rs=3.0 a0 (own value); sources/1706.09923.txt line 307; printed in Ha, total; printed correlation energy -0.3780(3), E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#16: method_as_published \"CCSDT [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDT; ion: CCSD fitted in 1/M with chosen polynomial order, higher levels by ing ; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" -> \"CCSDT [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDT; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" (The value is correct (E_c = -0.3780(3) at Table I (txt lines 303-311), row CCSDT, column rs = 3 a0 (14-electron UEG, CBS-extrapolated correlation energies in hartrees, total); E = N E_HF + E_c = 14 x ) | Eq. (7) (txt line 154-159): 'H = sum_k 1/2 (k^2 + V_M) c+c + ...', with 'V_M the Madelung constant that does not affect the correlation energy'; cubic box of length L; no Ewald-sum statement; no Hartree-Fock energy printed. Only correlation energies are printed, so the convention cannot be checked against a printed HF value.",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "HANDE-QMC",
+            "version": null,
+            "url": "https://github.com/hande-qmc/hande"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "we calculate ground state correlation energies with stochastic coupled cluster ranging from coupled cluster singles and doubles (CCSD) to coupled cluster including all excitations up to quintuples (CCSDTQ5). ... For our stochastic calculations, we have made use of development versions of the HANDE code56. ... We have also run some FCIQMC calculations to compare our CCMC results to and we used the conventional and initiator versions for FCIQMC",
+          "location": "arXiv:1706.09923 (sources/1706.09923.txt), abstract; Sec. II (Coupled Cluster Monte Carlo); footnote 56 (\"See Ref. 69 and http://www.hande.org.uk/ for information and code.\")",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -1.04009094295,
+      "sigma": 0.000294,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSDTQ",
+      "ansatz": null,
+      "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ; CBS fit: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by fit level differences; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCSDTQ [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1706.09923 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.3833(3)",
+        "note": "Table I, row CCSDTQ, rs=3.0 a0 (own value); sources/1706.09923.txt line 308; printed in Ha, total; printed correlation energy -0.3833(3), E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#17: method_as_published \"CCSDTQ [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ; ion: CCSD fitted in 1/M with chosen polynomial order, higher levels by ing; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" -> \"CCSDTQ [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ; CBS extrapolation: CCSD fitted in 1/M with the polynomial order chosen by the chi^2 procedure of Sec. IV, higher levels by extrapolating level differences; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)\" (The value is correct (E_c = -0.3833(3) at Table I (txt lines 303-311), row CCSDTQ, column rs = 3 a0 (14-electron UEG, CBS-extrapolated correlation energies in hartrees, total); E = N E_HF + E_c = 14 x) | Eq. (7) (txt line 154-159): 'H = sum_k 1/2 (k^2 + V_M) c+c + ...', with 'V_M the Madelung constant that does not affect the correlation energy'; cubic box of length L; no Ewald-sum statement; no Hartree-Fock energy printed. Only correlation energies are printed, so the convention cannot be checked against a printed HF value.",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "HANDE-QMC",
+            "version": null,
+            "url": "https://github.com/hande-qmc/hande"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "we calculate ground state correlation energies with stochastic coupled cluster ranging from coupled cluster singles and doubles (CCSD) to coupled cluster including all excitations up to quintuples (CCSDTQ5). ... For our stochastic calculations, we have made use of development versions of the HANDE code56. ... We have also run some FCIQMC calculations to compare our CCMC results to and we used the conventional and initiator versions for FCIQMC",
+          "location": "arXiv:1706.09923 (sources/1706.09923.txt), abstract; Sec. II (Coupled Cluster Monte Carlo); footnote 56 (\"See Ref. 69 and http://www.hande.org.uk/ for information and code.\")",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -1.04049094294,
+      "sigma": 0.000294,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSDTQ5",
+      "ansatz": null,
+      "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ5; complete-basis estimate from the Table I footnotes; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCSDTQ5 [coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ5; complete-basis estimate from the Table I footnotes; extrapolated: 1/M → 0 (complete basis)] (arXiv:1706.09923)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1706.09923 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.3837(3)",
+        "note": "Table I, row CCSDTQ5, rs=3.0 a0 (own value); sources/1706.09923.txt line 309; printed in Ha, total; printed correlation energy -0.3837(3), E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Eq. (7) (txt line 154-159): 'H = sum_k 1/2 (k^2 + V_M) c+c + ...', with 'V_M the Madelung constant that does not affect the correlation energy'; cubic box of length L; no Ewald-sum statement; no Hartree-Fock energy printed. Only correlation energies are printed, so the convention cannot be checked against a printed HF value.",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "HANDE-QMC",
+            "version": null,
+            "url": "https://github.com/hande-qmc/hande"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "we calculate ground state correlation energies with stochastic coupled cluster ranging from coupled cluster singles and doubles (CCSD) to coupled cluster including all excitations up to quintuples (CCSDTQ5). ... For our stochastic calculations, we have made use of development versions of the HANDE code56. ... We have also run some FCIQMC calculations to compare our CCMC results to and we used the conventional and initiator versions for FCIQMC",
+          "location": "arXiv:1706.09923 (sources/1706.09923.txt), abstract; Sec. II (Coupled Cluster Monte Carlo); footnote 56 (\"See Ref. 69 and http://www.hande.org.uk/ for information and code.\")",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.847790942946,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "lmCCD",
+      "ansatz": null,
+      "method_detail": "ladders + mosaics only; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "lmCCD [ladders + mosaics only; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.191",
+        "note": "Table III, rs=3.0, column lmCCD; sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.191, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column lmCCD; sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.191 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.191) = -0.847790943; stored -0.847790942946 (diff -5.8e-13)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#126"
+        }
+      }
+    },
+    {
+      "energy": -0.995790942945,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "CCD",
+      "ansatz": null,
+      "method_detail": "full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCD [full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.339",
+        "note": "Table III, rs=3.0, column CCD; sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.339, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column CCD; sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.339 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.339) = -0.995790943; stored -0.995790942945 (diff 4.2e-13)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type extrapolated agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#127"
+        }
+      }
+    },
+    {
+      "energy": -1.12579094295,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "rmCCD",
+      "ansatz": null,
+      "method_detail": "rings and mosaics; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "rmCCD [rings and mosaics; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.469",
+        "note": "Table III, rs=3.0, column rmCCD; sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.469, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column rmCCD; sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.469 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.469) = -1.125790943; stored -1.12579094295 (diff -4.6e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#128"
+        }
+      }
+    },
+    {
+      "energy": -1.65079094295,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "rxmCCD",
+      "ansatz": null,
+      "method_detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "rxmCCD [rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.994",
+        "note": "Table III, rs=3.0, column rxmCCD; sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.994, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column rxmCCD; sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.994 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.994) = -1.650790943; stored -1.65079094295 (diff -4.6e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#129"
+        }
+      }
+    },
+    {
+      "energy": -1.02479094294,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "dRPA + SOSEX",
+      "ansatz": null,
+      "method_detail": "dRPA+SOSEX from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "d+S (KS) [dRPA+SOSEX from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.368",
+        "note": "Table III, rs=3.0, column d+S (KS); sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.368, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column d+S (KS); sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.368 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.368) = -1.024790943; stored -1.02479094294 (diff 5.4e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#130"
+        }
+      }
+    },
+    {
+      "energy": -1.25279094294,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "dRPA",
+      "ansatz": null,
+      "method_detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "dRPA (KS) [direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.596",
+        "note": "Table III, rs=3.0, column dRPA (KS); sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.596, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column dRPA (KS); sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.596 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.596) = -1.252790943; stored -1.25279094294 (diff 5.4e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#131"
+        }
+      }
+    },
+    {
+      "energy": -0.900790942946,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "dRPA + SOSEX",
+      "ansatz": null,
+      "method_detail": "dRPA+SOSEX from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "d+S (HF) [dRPA+SOSEX from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.244",
+        "note": "Table III, rs=3.0, column d+S (HF); sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.244, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column d+S (HF); sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.244 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.244) = -0.900790943; stored -0.900790942946 (diff -5.8e-13)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#132"
+        }
+      }
+    },
+    {
+      "energy": -1.04379094295,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 14,
+      "einf": null,
+      "v_score": null,
+      "method": "dRPA",
+      "ansatz": null,
+      "method_detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "dRPA (HF) [direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.387",
+        "note": "Table III, rs=3.0, column dRPA (HF); sources/1310.6806.txt line 495; printed in Ha, total; printed correlation energy -0.387, E = E_HF + E_c with E_HF = -0.0469136387818 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table III (N=14), row rs=3, column dRPA (HF); sources/1310.6806v2.txt line 495",
+          "reported_as": "E_c = -0.387 (a.u., total for N=14)",
+          "conversion": "14 * E_HF(hf.mjs 3 sc 7 7 3) + E_c = 14 * -0.04691363878181593 + (-0.387) = -1.043790943; stored -1.04379094295 (diff -4.6e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#133"
+        }
+      }
+    }
+  ],
+  "url": "https://qmbl.org/i/HEG3D/sc_14_P_7_7_3/",
+  "per_site_divisor": 14,
+  "per_site_label": "E/N (Ha)",
+  "best": {
+    "exact": null,
+    "variational": null,
+    "projected": {
+      "energy": -1.02929094294,
+      "sigma": 0.0005,
+      "method": "ph-AFQMC",
+      "ansatz": "RHF",
+      "method_detail": "single-determinant RHF trial, basis M = 925 plane waves (1850 spin orbitals), time step 0.005 a.u., 2880 walkers; QMCPACK",
+      "reference": "Joonho Lee, Fionn D. Malone, Miguel A. Morales, An Auxiliary-Field Quantum Monte Carlo Perspective on the Ground State of the Dense Uniform Electron Gas: An Investigation with Hartree-Fock Trial Wavefunctions, J. Chem. Phys. 151, 064122, arXiv:1905.04361, doi:10.1063/1.5109572",
+      "bound_type": "projected",
+      "energy_per_site": -0.07352078163857143
+    },
+    "extrapolated": {
+      "energy": -1.04049094294,
+      "sigma": 0.000294,
+      "method": "CCSDTQ5",
+      "ansatz": null,
+      "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ5; complete-basis estimate from the Table I footnotes; extrapolated: 1/M → 0 (complete basis)",
+      "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+      "bound_type": "extrapolated",
+      "energy_per_site": -0.07432078163857143
+    },
+    "approximate": {
+      "energy": -1.65079094295,
+      "sigma": null,
+      "method": "rxmCCD",
+      "ansatz": null,
+      "method_detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "bound_type": "approximate",
+      "energy_per_site": -0.11791363878214287
+    },
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -1.04049094294,
+    "sigma": 0.000294,
+    "method": "CCSDTQ5",
+    "ansatz": null,
+    "method_detail": "coupled cluster Monte Carlo (HANDE), non-initiator; level CCSDTQ5; complete-basis estimate from the Table I footnotes; extrapolated: 1/M → 0 (complete basis)",
+    "reference": "Verena A. Neufeld and Alex J. W. Thom, A study of the dense Uniform Electron Gas with high orders of Coupled Cluster, J. Chem. Phys. 147, 194105, arXiv:1706.09923, doi:10.1063/1.5003794",
+    "bound_type": "extrapolated",
+    "energy_per_site": -0.07432078163857143
+  },
+  "no_record_reason": null
+}

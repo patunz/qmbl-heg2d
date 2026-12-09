@@ -1,0 +1,9 @@
+{
+ "instance": "HEG3D/sc_54_P_27_27_15",
+ "energy_per_site": -0.040175020772876505,
+ "sigma_per_site": 1.1563771232780758e-06,
+ "blocks": 200,
+ "chains": 2048,
+ "moves_per_block": 20,
+ "step": 0.7285807506158157
+}

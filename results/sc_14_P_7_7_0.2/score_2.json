@@ -1,0 +1,138 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_0.2",
+ "state": "/workspace/batch/HEG3D_sc_14_P_7_7_0.2/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": 355.757516723335,
+ "sigma_total": 0.034423910285715335,
+ "energy_per_site": 25.41125119452393,
+ "sigma_per_site": 0.0024588507346939526,
+ "variance_total": 72.15028546868656,
+ "v_score": null,
+ "einf": null,
+ "dof": 14,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0042"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 63421, tail 64084, IAT 1.02"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.75, halves z +0.36, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.27 (sqrt-n 2.27, 0.1% 2.65)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 0.999997852035964,
+  "e_rhat_bulk": 0.999997852035964,
+  "e_rhat_folded": 0.9998156847463223,
+  "logabs_rhat": 1.0041569620011106,
+  "logabs_rhat_bulk": 1.0041569620011106,
+  "logabs_rhat_folded": 1.0006204666588505,
+  "ess_bulk": 63421.11148950118,
+  "ess_tail": 64084.01034426775,
+  "ess_raw": 64379.50096270274,
+  "iat": 1.0179637776000665,
+  "tau_netket": 0.008981888800033255,
+  "sigma": 0.034423910285715335,
+  "sigma_iat": 0.03347689914472729,
+  "sigma_blocking": 0.03346147755134929,
+  "sigma_chain_means": 0.034423910285715335,
+  "sigma_ratio_max_min": 1.0287624099350998,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.7496921988297494,
+  "halves_z": 0.36033476761623434,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.2666733442441283,
+  "alpha_sqrt_n": 2.2666733442441283,
+  "alpha_0p1pct": 2.654187102023625,
+  "trim_1e-4_shift_iid_sigma": 0.6184033903656455,
+  "acceptance_mean": 0.9998626708984375,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 0.9999389611182323,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.41099435077759416
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 26.1569829180371,
+ "device": "cuda:0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "4bccb5c4adc9",
+ "seed": 2,
+ "n_burn": 2000,
+ "qmbl_record": {
+  "energy_per_site": 25.405000427785716,
+  "bound_type": "extrapolated",
+  "method": "CCD"
+ },
+ "state_hash": "f3823bd48ded9f8a",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 4.440892098500626e-16,
+   "pass": true,
+   "detail": "xi -3.65148338001898 (kappa 5.14783) vs hf.mjs formula -3.65148338001898"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.7763568394002505e-15,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi"
+  },
+  {
+   "name": "twist",
+   "value": 1.7763568394002505e-15,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.028990589872175593,
+ "local_energy": "verifier Ewald (kappa 5.14783) + kinetic by fwdlap",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": 25.41125119452393,
+ "scorer": "qrec_verify.continuum v1.8",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "jax:/workspace/batch/HEG3D_sc_14_P_7_7_0.2/state3d.py:build"
+}

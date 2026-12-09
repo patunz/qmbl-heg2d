@@ -1,0 +1,45 @@
+N=21 L=40.6120 params=36
+burn-in done, step 0.4021
+E1201 21:47:48.366884    1923 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module input_transpose_fusion for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1201 21:50:40.068260    1809 slow_operation_alarm.cc:140] The operation took 4m51.701457189s
+
+********************************
+[Compiling module input_transpose_fusion for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+it     0  E/N 0.085399  var/N 0.53221  acc 0.50  |dp|_S 6.68  380s
+it    25  E/N 0.131176  var/N 0.66891  acc 0.50  |dp|_S 7.49  383s
+it    50  E/N 0.030021  var/N 0.29855  acc 0.50  |dp|_S 5.01  386s
+it    75  E/N -0.118091  var/N 0.01437  acc 0.50  |dp|_S 1.1  389s
+it   100  E/N -0.142662  var/N 0.00086  acc 0.50  |dp|_S 0.266  392s
+it   125  E/N -0.145341  var/N 0.00025  acc 0.50  |dp|_S 0.141  395s
+it   150  E/N -0.146042  var/N 0.00009  acc 0.50  |dp|_S 0.0784  398s
+it   175  E/N -0.146246  var/N 0.00004  acc 0.50  |dp|_S 0.0433  401s
+it   200  E/N -0.146328  var/N 0.00003  acc 0.50  |dp|_S 0.0249  404s
+it   225  E/N -0.146344  var/N 0.00002  acc 0.50  |dp|_S 0.015  407s
+it   250  E/N -0.146341  var/N 0.00002  acc 0.50  |dp|_S 0.00797  410s
+it   275  E/N -0.146372  var/N 0.00002  acc 0.50  |dp|_S 0.0053  413s
+it   300  E/N -0.146383  var/N 0.00002  acc 0.50  |dp|_S 0.00362  416s
+it   325  E/N -0.146371  var/N 0.00002  acc 0.50  |dp|_S 0.00362  419s
+it   350  E/N -0.146363  var/N 0.00002  acc 0.50  |dp|_S 0.00328  422s
+it   375  E/N -0.146338  var/N 0.00002  acc 0.50  |dp|_S 0.003  425s
+it   400  E/N -0.146362  var/N 0.00002  acc 0.50  |dp|_S 0.00357  428s
+it   425  E/N -0.146366  var/N 0.00002  acc 0.50  |dp|_S 0.00253  431s
+it   450  E/N -0.146340  var/N 0.00002  acc 0.50  |dp|_S 0.00447  434s
+it   475  E/N -0.146397  var/N 0.00002  acc 0.50  |dp|_S 0.00194  437s
+it   500  E/N -0.146358  var/N 0.00002  acc 0.50  |dp|_S 0.00337  440s
+it   525  E/N -0.146389  var/N 0.00002  acc 0.50  |dp|_S 0.00203  443s
+it   550  E/N -0.146373  var/N 0.00002  acc 0.50  |dp|_S 0.00525  446s
+it   575  E/N -0.146347  var/N 0.00002  acc 0.50  |dp|_S 0.00504  449s
+it   600  E/N -0.146371  var/N 0.00002  acc 0.50  |dp|_S 0.00175  452s
+it   625  E/N -0.146335  var/N 0.00002  acc 0.50  |dp|_S 0.00419  455s
+it   650  E/N -0.146336  var/N 0.00002  acc 0.50  |dp|_S 0.00482  458s
+it   675  E/N -0.146357  var/N 0.00002  acc 0.50  |dp|_S 0.00293  461s
+it   700  E/N -0.146348  var/N 0.00002  acc 0.50  |dp|_S 0.00289  464s
+it   725  E/N -0.146376  var/N 0.00002  acc 0.50  |dp|_S 0.00225  467s
+it   750  E/N -0.146372  var/N 0.00002  acc 0.50  |dp|_S 0.00366  470s
+it   775  E/N -0.146371  var/N 0.00002  acc 0.50  |dp|_S 0.00494  473s
+it   799  E/N -0.146354  var/N 0.00002  acc 0.50  |dp|_S 0.00227  475s
+{"instance": "HEG2D/square_21_P_21_0_5", "energy_per_site": -0.14636027785021116, "sigma_per_site": 9.369806122168713e-07, "blocks": 400, "chains": 4096, "moves_per_block": 20, "step": 0.5144815941937139}

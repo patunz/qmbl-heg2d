@@ -1,0 +1,128 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 54,
+  "boundary": "P",
+  "params": {
+    "N_up": 27,
+    "N_dn": 27,
+    "rs": 15,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_54_P_27_27_15",
+  "rows": [
+    {
+      "energy": -1.93981017438,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 54,
+      "einf": null,
+      "v_score": null,
+      "method": "mCCD",
+      "ansatz": null,
+      "method_detail": "mosaics only (a self-consistent Brueckner MP2); extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "mCCD [mosaics only (a self-consistent Brueckner MP2); extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "approximate",
+      "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.416",
+        "note": "Table II, rs=15.0, column mCCD; sources/1310.6806.txt line 468; printed in Ha, total; printed correlation energy -0.416, E = E_HF + E_c with E_HF = -0.028218706933 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table II (N=54), row rs=15, column mCCD; sources/1310.6806v2.txt line 468",
+          "reported_as": "E_c = -0.416 (a.u., total for N=54)",
+          "conversion": "54 * E_HF(hf.mjs 3 sc 27 27 15) + E_c = 54 * -0.028218706932998244 + (-0.416) = -1.939810174; stored -1.93981017438 (diff 1.9e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type approximate agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations)",
+          "source_entry": "SP1-arxiv-1310-6806#250"
+        }
+      }
+    },
+    {
+      "energy": -1.96381017438,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 54,
+      "einf": null,
+      "v_score": null,
+      "method": "CCD",
+      "ansatz": null,
+      "method_detail": "full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "CCD [full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)] (arXiv:1310.6806)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1310.6806 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -0.440",
+        "note": "Table II, rs=15.0, column CCD; sources/1310.6806.txt line 468; printed in Ha, total; printed correlation energy -0.440, E = E_HF + E_c with E_HF = -0.028218706933 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text in sources/; journal copy not read | Sec. II (txt line 64-81): HF eigenvalues with the zero-momentum integral given by 'vM, the Madelung constant ... defined uniquely for a cell geometry and box length, and here we calculate it to be vM L ~ 2.8372'. No Ewald-sum statement beyond that. The paper prints correlation energies only, which do not depend on the Madelung term, and no Hartree-Fock energy.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1310.6806v2 PDF (arxiv.org/pdf/1310.6806v2, same file as qmbl/sources/1310.6806.pdf), pypdf layout mode, re-extracted into the verify sources cache; page 9 also checked as an image; journal (AIP) 403, arXiv only",
+          "location": "Table II (N=54), row rs=15, column CCD; sources/1310.6806v2.txt line 468",
+          "reported_as": "E_c = -0.440 (a.u., total for N=54)",
+          "conversion": "54 * E_HF(hf.mjs 3 sc 27 27 15) + E_c = 54 * -0.028218706932998244 + (-0.440) = -1.963810174; stored -1.96381017438 (diff 1.9e-12)",
+          "note": "closed shell at Gamma (hf.mjs open_shell false); cell sc fixed by vM L = 2.8372 (sc Ewald gives 2.83730); no sigma printed (stored null correct); bound_type extrapolated agrees with Sec. II (1/M CBS extrapolation) and RULES.md 4/12.4; own computation; no duplicate row on the instance (nearest other-paper rows are independent computations); record row: holds the record as the only non-approximate row on the instance",
+          "source_entry": "SP1-arxiv-1310-6806#251"
+        }
+      }
+    }
+  ],
+  "url": "https://qmbl.org/i/HEG3D/sc_54_P_27_27_15/",
+  "per_site_divisor": 54,
+  "per_site_label": "E/N (Ha)",
+  "best": {
+    "exact": null,
+    "variational": null,
+    "projected": null,
+    "extrapolated": {
+      "energy": -1.96381017438,
+      "sigma": null,
+      "method": "CCD",
+      "ansatz": null,
+      "method_detail": "full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "bound_type": "extrapolated",
+      "energy_per_site": -0.036366855081111114
+    },
+    "approximate": {
+      "energy": -1.93981017438,
+      "sigma": null,
+      "method": "mCCD",
+      "ansatz": null,
+      "method_detail": "mosaics only (a self-consistent Brueckner MP2); extrapolated: 1/M → 0 (complete basis)",
+      "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+      "bound_type": "approximate",
+      "energy_per_site": -0.035922410636666666
+    },
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -1.96381017438,
+    "sigma": null,
+    "method": "CCD",
+    "ansatz": null,
+    "method_detail": "full CCD (driver, ladders, rings, crossed-rings, mosaics); equals CCSD in the HEG; extrapolated: 1/M → 0 (complete basis)",
+    "reference": "James J. Shepherd, Thomas M. Henderson, and Gustavo E. Scuseria, Coupled Cluster Channels in the Homogeneous Electron Gas, J. Chem. Phys. 140, 124102, arXiv:1310.6806, doi:10.1063/1.4867783",
+    "bound_type": "extrapolated",
+    "energy_per_site": -0.036366855081111114
+  },
+  "no_record_reason": null
+}

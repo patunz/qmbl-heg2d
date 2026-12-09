@@ -19,6 +19,7 @@ ap.add_argument("--chains", type=int, default=4096)
 ap.add_argument("--moves", type=int, default=20, help="all-electron moves per iteration")
 ap.add_argument("--lr", type=float, default=0.05)
 ap.add_argument("--diag", type=float, default=1e-3, help="SR diagonal shift (relative)")
+ap.add_argument("--trust", type=float, default=0.1, help="largest step per iteration, in the SR metric")
 ap.add_argument("--init", default=None, help="params .npz to start from")
 ap.add_argument("--measure", type=int, default=400, help="measurement blocks after training")
 ap.add_argument("--seed", type=int, default=0)
@@ -32,18 +33,20 @@ from jax.flatten_util import ravel_pytree
 sys.path.insert(0, str(Path(a.verifier).resolve()))
 from qrec_verify import continuum as CT
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import state as ST
+import state as ST2
+import state3d as ST3
 
 inst = json.load(open(a.instance_file))
+ST = {"HEG2D": ST2, "HEG3D": ST3}[inst["model"]]
 cell = CT.cell_from_instance(inst)
 n, dim = cell.n, cell.dim
 _, _, L = ST.geometry(inst)
-assert np.allclose(cell.A, L * np.eye(2)), (cell.A, L)
+assert np.allclose(cell.A, L * np.eye(dim)), (cell.A, L)
 ew = CT.Ewald.build(cell.A)
 pe = ew.energy_fn(n)
 apply_fn = ST.build(inst)
 
-params = ST.init_params()
+params = ST.init_params(inst)
 if a.init:
     with np.load(a.init) as z:
         params = {k: np.asarray(z[k]) for k in z.files}
@@ -119,7 +122,7 @@ for it in range(a.iters):
     dp = jnp.linalg.solve(S, g)
     # trust region on the parameter change, measured by the SR metric
     norm = float(jnp.sqrt(dp @ S @ dp))
-    lr = a.lr * min(1.0, 0.1 / max(norm * a.lr, 1e-12))
+    lr = a.lr * min(1.0, a.trust / max(norm * a.lr, 1e-12))
     p = p - lr * dp
     ev = float(jnp.var(e))
     hist.append({"it": it, "E": float(em) / n, "var": ev / n, "acc": float(acc)})

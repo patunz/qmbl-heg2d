@@ -1,0 +1,106 @@
+{
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 21,
+  "boundary": "P",
+  "params": {
+    "N_up": 21,
+    "N_dn": 0,
+    "rs": 20,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/square_21_P_21_0_20",
+  "rows": [
+    {
+      "energy": -0.973035,
+      "sigma": 0.000315,
+      "energy_variance": null,
+      "dof": 21,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "RPA (Gaskell) pseudopotential",
+      "method_as_published": "VMC (Slater-Jastrow, RPA pseudopotential)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "doi:10.1103/PhysRevB.39.5005: text layer of the publisher PDF (1989 scan), every number checked against the page image at 300 dpi; no LLM transcription of numbers; single reading + page-image check",
+        "reported_as": "−0.09267(3)",
+        "note": "Table II (fully polarized fluid), row N = 21, column rs = 20; dl/tanatar-ceperley-1989.txt line 215; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. ",
+            "Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). "
+          ],
+          "location": "dl/tanatar-ceperley-1989.txt lines 43, 136-139, 154, 180-181, 199-203",
+          "version_read": "qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt (PRB 39, 5005; not in sources/)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 B. Tanatar & D. M. Ceper 14",
+          "from": "Table II (fully polarized fluid), row N = 21, column rs = 20; dl/tanatar-ceperley-1989.txt line 215; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. Every number checked against the page image (300 dpi).",
+          "to": "Table II (fully polarized fluid), row N = 21, column rs = 20; dl/tanatar-ceperley-1989.txt line 215; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi)."
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 32,
+      "found": 0,
+      "note": "88 citing works, 88 on arXiv, 88 fetched; 32 read in full, 56 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 59,
+      "found": 0,
+      "note": "152 citing works, 152 on arXiv, 148 fetched; 59 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ],
+  "url": "https://qmbl.org/i/HEG2D/square_21_P_21_0_20/",
+  "per_site_divisor": 21,
+  "per_site_label": "E/N (Ha)",
+  "best": {
+    "exact": null,
+    "variational": {
+      "energy": -0.973035,
+      "sigma": 0.000315,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "RPA (Gaskell) pseudopotential",
+      "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+      "bound_type": "variational",
+      "energy_per_site": -0.046335
+    },
+    "projected": null,
+    "extrapolated": null,
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -0.973035,
+    "sigma": 0.000315,
+    "method": "VMC",
+    "ansatz": "SJ",
+    "method_detail": "RPA (Gaskell) pseudopotential",
+    "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+    "bound_type": "variational",
+    "energy_per_site": -0.046335
+  },
+  "no_record_reason": null
+}

@@ -1,0 +1,93 @@
+N=14 L=31.0810 params=36
+burn-in done, step 1.0321
+E1204 21:37:04.727343   19493 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module input_reduce_fusion.13 for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1204 21:37:20.278526   19396 slow_operation_alarm.cc:140] The operation took 2m15.551191287s
+
+********************************
+[Compiling module input_reduce_fusion.13 for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+it     0  E/N -0.058730  var/N 0.00136  acc 0.50  |dp|_S 0.218  178s
+it    25  E/N -0.061310  var/N 0.00057  acc 0.50  |dp|_S 0.134  179s
+it    50  E/N -0.062358  var/N 0.00038  acc 0.50  |dp|_S 0.0914  180s
+it    75  E/N -0.063016  var/N 0.00029  acc 0.50  |dp|_S 0.0636  181s
+it   100  E/N -0.063233  var/N 0.00025  acc 0.50  |dp|_S 0.0435  182s
+it   125  E/N -0.063399  var/N 0.00023  acc 0.50  |dp|_S 0.0339  183s
+it   150  E/N -0.063532  var/N 0.00023  acc 0.50  |dp|_S 0.0237  184s
+it   175  E/N -0.063432  var/N 0.00022  acc 0.50  |dp|_S 0.0201  185s
+it   200  E/N -0.063520  var/N 0.00022  acc 0.50  |dp|_S 0.0187  186s
+it   225  E/N -0.063572  var/N 0.00022  acc 0.50  |dp|_S 0.0133  187s
+it   250  E/N -0.063533  var/N 0.00023  acc 0.50  |dp|_S 0.0137  189s
+it   275  E/N -0.063521  var/N 0.00024  acc 0.50  |dp|_S 0.0153  190s
+it   300  E/N -0.063436  var/N 0.00022  acc 0.50  |dp|_S 0.00841  191s
+it   325  E/N -0.063467  var/N 0.00024  acc 0.50  |dp|_S 0.0121  192s
+it   350  E/N -0.063450  var/N 0.00023  acc 0.50  |dp|_S 0.00734  193s
+it   375  E/N -0.063514  var/N 0.00021  acc 0.50  |dp|_S 0.0103  194s
+it   400  E/N -0.063392  var/N 0.00021  acc 0.50  |dp|_S 0.00955  195s
+it   425  E/N -0.063510  var/N 0.00022  acc 0.50  |dp|_S 0.0138  196s
+it   450  E/N -0.063346  var/N 0.00027  acc 0.50  |dp|_S 0.0366  197s
+it   475  E/N -0.063383  var/N 0.00022  acc 0.50  |dp|_S 0.01  198s
+it   500  E/N -0.063527  var/N 0.00021  acc 0.50  |dp|_S 0.011  199s
+it   525  E/N -0.063522  var/N 0.00021  acc 0.50  |dp|_S 0.0102  200s
+it   550  E/N -0.063494  var/N 0.00024  acc 0.50  |dp|_S 0.0274  201s
+it   575  E/N -0.063436  var/N 0.00021  acc 0.50  |dp|_S 0.0153  202s
+it   600  E/N -0.063514  var/N 0.00021  acc 0.50  |dp|_S 0.015  203s
+it   625  E/N -0.063517  var/N 0.00020  acc 0.50  |dp|_S 0.0122  205s
+it   650  E/N -0.063415  var/N 0.00021  acc 0.50  |dp|_S 0.00865  206s
+it   675  E/N -0.063575  var/N 0.00021  acc 0.50  |dp|_S 0.0105  207s
+it   700  E/N -0.063467  var/N 0.00021  acc 0.50  |dp|_S 0.0141  208s
+it   725  E/N -0.063419  var/N 0.00021  acc 0.50  |dp|_S 0.0111  209s
+it   750  E/N -0.063488  var/N 0.00020  acc 0.50  |dp|_S 0.0158  210s
+it   775  E/N -0.063350  var/N 0.00020  acc 0.50  |dp|_S 0.0129  211s
+it   800  E/N -0.063418  var/N 0.00020  acc 0.50  |dp|_S 0.00968  212s
+it   825  E/N -0.063489  var/N 0.00028  acc 0.50  |dp|_S 0.0387  213s
+it   850  E/N -0.063495  var/N 0.00020  acc 0.50  |dp|_S 0.00981  214s
+it   875  E/N -0.063488  var/N 0.00020  acc 0.50  |dp|_S 0.0171  215s
+it   900  E/N -0.063530  var/N 0.00019  acc 0.50  |dp|_S 0.0158  216s
+it   925  E/N -0.063414  var/N 0.00020  acc 0.50  |dp|_S 0.0219  217s
+it   950  E/N -0.063489  var/N 0.00020  acc 0.50  |dp|_S 0.0164  218s
+it   975  E/N -0.063591  var/N 0.00018  acc 0.50  |dp|_S 0.00799  219s
+it  1000  E/N -0.063461  var/N 0.00019  acc 0.50  |dp|_S 0.00865  220s
+it  1025  E/N -0.063438  var/N 0.00019  acc 0.50  |dp|_S 0.0148  222s
+it  1050  E/N -0.063460  var/N 0.00021  acc 0.50  |dp|_S 0.0203  223s
+it  1075  E/N -0.063482  var/N 0.00020  acc 0.50  |dp|_S 0.0165  224s
+it  1100  E/N -0.063509  var/N 0.00019  acc 0.50  |dp|_S 0.0125  225s
+it  1125  E/N -0.063432  var/N 0.00019  acc 0.50  |dp|_S 0.0209  226s
+it  1150  E/N -0.063556  var/N 0.00018  acc 0.50  |dp|_S 0.00947  227s
+it  1175  E/N -0.063496  var/N 0.00018  acc 0.50  |dp|_S 0.00925  228s
+it  1200  E/N -0.063431  var/N 0.00018  acc 0.50  |dp|_S 0.013  229s
+it  1225  E/N -0.063458  var/N 0.00019  acc 0.50  |dp|_S 0.0109  230s
+it  1250  E/N -0.063413  var/N 0.00019  acc 0.50  |dp|_S 0.015  231s
+it  1275  E/N -0.063552  var/N 0.00019  acc 0.50  |dp|_S 0.018  232s
+it  1300  E/N -0.063479  var/N 0.00017  acc 0.50  |dp|_S 0.00697  233s
+it  1325  E/N -0.063445  var/N 0.00018  acc 0.50  |dp|_S 0.00818  234s
+it  1350  E/N -0.063608  var/N 0.00018  acc 0.50  |dp|_S 0.00855  235s
+it  1375  E/N -0.063486  var/N 0.00016  acc 0.50  |dp|_S 0.00907  236s
+it  1400  E/N -0.063397  var/N 0.00017  acc 0.49  |dp|_S 0.0115  237s
+it  1425  E/N -0.063546  var/N 0.00018  acc 0.50  |dp|_S 0.0081  239s
+it  1450  E/N -0.063441  var/N 0.00018  acc 0.50  |dp|_S 0.00962  240s
+it  1475  E/N -0.063525  var/N 0.00018  acc 0.50  |dp|_S 0.0106  241s
+it  1500  E/N -0.063535  var/N 0.00017  acc 0.50  |dp|_S 0.0119  242s
+it  1525  E/N -0.063489  var/N 0.00019  acc 0.50  |dp|_S 0.0121  243s
+it  1550  E/N -0.063469  var/N 0.00018  acc 0.50  |dp|_S 0.0123  244s
+it  1575  E/N -0.063418  var/N 0.00018  acc 0.50  |dp|_S 0.0162  245s
+it  1600  E/N -0.063530  var/N 0.00018  acc 0.50  |dp|_S 0.0115  246s
+it  1625  E/N -0.063566  var/N 0.00017  acc 0.50  |dp|_S 0.0101  247s
+it  1650  E/N -0.063553  var/N 0.00018  acc 0.50  |dp|_S 0.00914  248s
+it  1675  E/N -0.063484  var/N 0.00020  acc 0.50  |dp|_S 0.0199  249s
+it  1700  E/N -0.063474  var/N 0.00017  acc 0.50  |dp|_S 0.00969  250s
+it  1725  E/N -0.063557  var/N 0.00020  acc 0.50  |dp|_S 0.0146  251s
+it  1750  E/N -0.063559  var/N 0.00018  acc 0.50  |dp|_S 0.00886  252s
+it  1775  E/N -0.063525  var/N 0.00017  acc 0.50  |dp|_S 0.0167  253s
+it  1800  E/N -0.063445  var/N 0.00018  acc 0.50  |dp|_S 0.0108  254s
+it  1825  E/N -0.063501  var/N 0.00019  acc 0.50  |dp|_S 0.0193  256s
+it  1850  E/N -0.063530  var/N 0.00018  acc 0.50  |dp|_S 0.00728  257s
+it  1875  E/N -0.063455  var/N 0.00018  acc 0.50  |dp|_S 0.0103  258s
+it  1900  E/N -0.063523  var/N 0.00021  acc 0.50  |dp|_S 0.0218  259s
+it  1925  E/N -0.063477  var/N 0.00019  acc 0.50  |dp|_S 0.0136  260s
+it  1950  E/N -0.063438  var/N 0.00018  acc 0.50  |dp|_S 0.0111  261s
+it  1975  E/N -0.063433  var/N 0.00017  acc 0.50  |dp|_S 0.00791  262s
+it  1999  E/N -0.063500  var/N 0.00017  acc 0.50  |dp|_S 0.0107  263s
+{"instance": "HEG3D/sc_14_P_7_7_8", "energy_per_site": -0.06348305265254094, "sigma_per_site": 4.606848383148448e-06, "blocks": 200, "chains": 4096, "moves_per_block": 20, "step": 0.8745600041045802}

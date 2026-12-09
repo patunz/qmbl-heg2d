@@ -1,0 +1,9 @@
+{
+ "instance": "HEG2D/square_26_P_13_13_10",
+ "energy_per_site": -0.0853362480656418,
+ "sigma_per_site": 1.4404793924602783e-06,
+ "blocks": 400,
+ "chains": 4096,
+ "moves_per_block": 20,
+ "step": 0.86173091237954
+}

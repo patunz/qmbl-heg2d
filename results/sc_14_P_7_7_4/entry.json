@@ -1,0 +1,44 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_4",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.08205139883629894,
+   "sigma_per_site": 3.989587321030489e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 25.74039959697984,
+   "state_hash": "cfbae85047181910"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.08209156270819154,
+   "sigma_per_site": 3.7881320353612085e-05,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 25.95964541216381,
+   "state_hash": "cfbae85047181910"
+  }
+ ],
+ "agreement_sigmas": 0.7300501070934569,
+ "energy_per_site": -0.08207252038285791,
+ "sigma_per_site": 2.7470728632489914e-05,
+ "energy_total": -1.1490152853600106,
+ "sigma_total": 0.0003845902008548588,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.07925186621214286,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "problems": [],
+ "verified": true
+}
